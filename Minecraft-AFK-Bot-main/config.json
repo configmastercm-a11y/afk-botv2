@@ -1,6 +1,6 @@
 {
-  "serverHost": "example.aternos.me",
-  "serverPort": 12345,
+  "serverHost": "Senshi-mc.aternos.me",
+  "serverPort": 32144,
   "botUsername": "MyBot",
   "botChunk": 1
 }
